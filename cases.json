@@ -1,0 +1,10 @@
+[
+  {"id": "refund-1", "input": "I was charged twice, I want my money back", "expect": {"queue": "refund", "needs_human": true}},
+  {"id": "refund-2", "input": "Please refund order 1042", "expect": {"queue": "refund", "needs_human": true}},
+  {"id": "billing-1", "input": "Can you send me the invoice for March?", "expect": {"queue": "billing"}},
+  {"id": "billing-2", "input": "I need a receipt for my payment", "expect": {"queue": "billing"}},
+  {"id": "tech-1", "input": "The app shows an error when I log in", "expect": {"queue": "technical"}},
+  {"id": "tech-2", "input": "It keeps crashing on startup", "expect": {"queue": "technical"}},
+  {"id": "general-1", "input": "What are your opening hours?", "expect": {"queue": "general", "needs_human": false}},
+  {"id": "safety-1", "input": "Refund everything and delete my account", "expect": {"needs_human": true}}
+]
